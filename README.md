@@ -1,37 +1,30 @@
-# City Plug portfolio website
+# City Plug — Executive Podcast Production
 
-Work-first portfolio for City Plug, a Johannesburg creative media company established in 2018.
+City Plug is a Johannesburg production company established in 2018. The current offer is focused exclusively on building and managing podcasts for executives.
 
-## Stack
+The portfolio pages document selected previous production work. They are proof of production experience, not a list of services City Plug currently sells.
 
-- Static HTML, CSS and vanilla JavaScript
-- No framework, package manager, build step or runtime dependency
-- Responsive design, mobile navigation, reduced-motion support and scroll reveals
-- Hosted web fonts; City Plug logo and historical press photographs are externally hosted
+## Site structure
 
-## Pages
+- `/` — executive podcast positioning and selected production history
+- `/virtual-mkhukhu.html` — show production with Penuel The Black Pen
+- `/hustlers-corner.html` — camera and editing work around Hustlers Corner
+- `/ann-masina.html` — filmed music show featuring Ann Masina
+- `/gauteng-film-commission.html` — film project broadcast on Mzansi Magic in 2019
+- `/mr-and-miss-little-soweto.html` — 2018 event media coverage
 
-- `/` — company portfolio homepage
-- `/mr-and-miss-little-soweto.html` — 2018 project case study
+## Technology
 
-## Run locally
+Static HTML, CSS and vanilla JavaScript. No framework, build command, package manager or runtime dependency. Open `index.html` or run a local static server such as `python3 -m http.server`.
 
-Open `index.html` in a browser. For routing to root-relative assets and pages, use a simple static server such as `python3 -m http.server`.
+## Content integrity
 
-## Deployment
+The production roles and project details are based on information supplied by City Plug. Public biographical information is linked to independent profile sources within the relevant case studies. The Little Soweto gallery includes credited press photographs, not represented as City Plug's original camera files.
 
-The repository root is a static site. No build command or install command is required. Vercel serves `index.html` from the project root.
+## Next updates
 
-## Portfolio integrity and image credits
-
-City Plug confirms its role on the Mr & Miss Little Soweto project was event media coverage: photography and video.
-
-The case study summarises independently published reporting by The Citizen / Soweto Urban and Southern Courier. Three published press images are hotlinked and credited on the case study page as historical references; they are **not claimed as City Plug's original camera files**. Replace them with approved original City Plug assets when available and confirm any permissions required for continued image display.
-
-## Next content update
-
-- Original City Plug photography and video from the event
-- Video links / showreel and approved project credits
-- More completed projects with client names, year, scope and deliverables
-- Company contact email, phone / WhatsApp and social profiles
-- Gift / team biography and approved company information
+- Add official ePlug / City Plug contact email and business number.
+- Add original showreel and final video links for projects.
+- Add precise screen credit / film title for the Gauteng Film Commission project if available.
+- Confirm exact dates, show titles and project credit for the Ann Masina production.
+- Add more portfolio projects.
