@@ -55,3 +55,26 @@ footer{background:#111713;color:white;padding:31px 0 23px}.footer-top{display:fl
 .channel-actions a:hover{color:var(--orange);}
 @media(max-width:900px){.logo-grid{grid-template-columns:repeat(4,minmax(0,1fr));}.channel-showcase{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:600px){.logo-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.logo-grid .brand-logo{height:88px;padding:13px;}.logo-grid .brand-logo img{max-height:59px;}.channel-showcase{grid-template-columns:1fr;gap:14px;}.channel-card-copy{padding:17px;}.channel-card h3{font-size:24px;}}
+
+/* Launch polish: keep navigation and carousel controls inside their visual regions */
+.topbar{position:sticky;top:0;background:rgba(242,240,233,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.hero-art.hero-slider{position:relative;display:block;min-width:0;overflow:visible}
+.hero-art.hero-slider .hero-slides{inset:0;overflow:hidden;border-radius:1px}
+.hero-art.hero-slider .hero-slides:after{content:"";position:absolute;z-index:1;inset:55% 0 0;pointer-events:none;background:linear-gradient(transparent,rgba(0,0,0,.2))}
+.hero-art.hero-slider .hero-slide{object-position:center;user-select:none;-webkit-user-drag:none}
+.hero-art.hero-slider .hero-slide-caption{bottom:65px;left:20px;right:20px}
+.slider-controls{left:18px;right:18px;bottom:15px;z-index:4;height:32px;pointer-events:none}
+.slider-controls button{pointer-events:auto;display:grid;place-items:center;border:1px solid rgba(255,255,255,.16);border-radius:2px;box-shadow:0 3px 12px rgba(0,0,0,.16)}
+.slide-prev,.slide-next{width:32px;height:30px;transition:background .2s,transform .2s}
+.slide-prev:hover,.slide-next:hover{background:var(--orange);transform:translateY(-1px)}
+.slide-dots{gap:9px;pointer-events:auto}
+.slide-dot{cursor:pointer;transition:width .2s,background .2s;box-shadow:0 1px 5px rgba(0,0,0,.16)}
+.slide-dot:focus-visible,.slider-controls button:focus-visible,.nav a:focus-visible,.button:focus-visible,.text-link:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+@media(max-width:950px){.hero-art.hero-slider{height:450px}}
+@media(max-width:680px){
+ .topbar{position:sticky;top:0}
+ .hero-art.hero-slider{height:390px}
+ .hero-art.hero-slider .hero-slides{inset:0}
+ .hero-art.hero-slider .hero-slide-caption{left:14px;right:14px;bottom:59px}
+ .slider-controls{left:12px;right:12px;bottom:12px}
+}
